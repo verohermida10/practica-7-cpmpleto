@@ -1,0 +1,41 @@
+body{
+    background-color: black;
+    color: white;
+    display: grid;
+    place-content:center;
+}
+#form-Comentario{
+    resize: vertical;
+    max-height: 150px
+}
+#formulario{
+    display: grid;
+    border: 2px solid white;
+    padding: 4px;
+
+}
+#formulario input,#formulario>textarea{
+    margin-bottom: 10px;
+}
+
+
+#formulario> input:focus,#formulario>textarea:focus{
+    transform: scale(1.1);
+}
+
+
+
+#tabla{
+    border: 2px solid white;
+    margin-top: 30px;
+}
+
+#tabla>tfoot>tr>td{
+text-align: center;
+}
+#tabla td:hover{
+    background-color: red;
+}
+#tabla tr:hover{
+    background-color: blueviolet;
+}
